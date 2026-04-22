@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelPlannerBot | Your AI Travel Companion</title>
+    <meta name="description" content="Plan your dream vacation with the power of AI. Get personalized recommendations for destinations, hotels, and more.">
+    
+    <!-- SEO & Metadata -->
+    <meta property="og:title" content="TravelPlannerBot | AI Travel Planner">
+    <meta property="og:description" content="The smartest way to plan your next adventure.">
+    <meta property="og:type" content="website">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header id="header">
+        <div class="container">
+            <nav class="navbar glass">
+                <div class="brand">
+                    <span class="brand-icon">✈️</span>
+                    <h1 class="font-heading" style="font-size: 1.25rem;">TravelPlannerBot</h1>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#benefits">Benefits</a></li>
+                    <li><a href="#chat">Chat</a></li>
+                </ul>
+                <button class="btn btn-primary" id="headerChatBtn" style="padding: 0.5rem 1.25rem; font-size: 0.8rem;">
+                    Launch Bot
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="container">
+                <div class="hero-grid">
+                    <div class="hero-content reveal">
+                        <span class="badge" style="background: rgba(0, 242, 255, 0.1); color: var(--primary); padding: 6px 16px; border-radius: 100px; font-size: 0.8rem; font-weight: 600; margin-bottom: 1.5rem; display: inline-block; border: 1px solid var(--primary-glow);">
+                            ✨ Next-Gen Travel Planning
+                        </span>
+                        <h1>Plan Your <span class="text-gradient">Dream Journey</span> with AI</h1>
+                        <p>Experience the future of travel planning. From hidden gems to budget-friendly stays, our AI chatbot handles everything so you can focus on the adventure.</p>
+                        
+                        <div class="btn-group">
+                            <a href="#" class="btn btn-primary" id="openChatBtn">
+                                <span>Start Chatting</span>
+                                <span>→</span>
+                            </a>
+                            <a href="#features" class="btn btn-secondary">Explore Features</a>
+                        </div>
+
+                        <div class="stats" style="display: flex; gap: 2.5rem; margin-top: 1rem;">
+                            <div class="stat-item">
+                                <h3 style="color: var(--primary);">50k+</h3>
+                                <p style="font-size: 0.8rem; color: var(--text-dim);">Happy Travelers</p>
+                            </div>
+                            <div class="stat-item">
+                                <h3 style="color: var(--primary);">190+</h3>
+                                <p style="font-size: 0.8rem; color: var(--text-dim);">Countries Covered</p>
+                            </div>
+                            <div class="stat-item">
+                                <h3 style="color: var(--primary);">24/7</h3>
+                                <p style="font-size: 0.8rem; color: var(--text-dim);">AI Support</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="hero-visual reveal" style="display: flex; align-items: center; justify-content: center;">
+                        <div class="glass" style="padding: 2rem; border-radius: 32px; width: 100%; max-width: 400px; position: relative;">
+                            <div style="background: linear-gradient(135deg, var(--primary), var(--secondary)); height: 200px; border-radius: 20px; margin-bottom: 1.5rem; overflow: hidden;">
+                                <img src="https://images.unsplash.com/photo-1527631746610-bca00a040d60?auto=format&fit=crop&w=800&q=80" alt="Travel" style="width: 100%; height: 100%; object-fit: cover;">
+                            </div>
+                            <h3 style="margin-bottom: 0.5rem;">Ready to explore?</h3>
+                            <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 1.5rem;">"Suggest a 7-day trip to Japan on a budget of $2000."</p>
+                            <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                                <span class="badge" style="background: rgba(255,255,255,0.05); padding: 4px 12px; border-radius: 8px; font-size: 0.75rem; border: 1px solid var(--border-glass);">Tokyo</span>
+                                <span class="badge" style="background: rgba(255,255,255,0.05); padding: 4px 12px; border-radius: 8px; font-size: 0.75rem; border: 1px solid var(--border-glass);">Kyoto</span>
+                                <span class="badge" style="background: rgba(255,255,255,0.05); padding: 4px 12px; border-radius: 8px; font-size: 0.75rem; border: 1px solid var(--border-glass);">Osaka</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features -->
+        <section class="features-section" id="features">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>Powerful AI Features</h2>
+                    <p style="color: var(--text-muted);">Everything you need to craft the perfect itinerary</p>
+                </div>
+                <div class="grid-3">
+                    <div class="feature-card glass glass-hover reveal">
+                        <div class="feature-icon">🧭</div>
+                        <h3>Smart Destinations</h3>
+                        <p>Personalized recommendations based on your interests, mood, and past travels.</p>
+                    </div>
+                    <div class="feature-card glass glass-hover reveal">
+                        <div class="feature-icon">💰</div>
+                        <h3>Budget Optimization</h3>
+                        <p>Get the most out of every dollar with smart hotel and transport suggestions.</p>
+                    </div>
+                    <div class="feature-card glass glass-hover reveal">
+                        <div class="feature-icon">📅</div>
+                        <h3>Dynamic Itineraries</h3>
+                        <p>Day-by-day plans that adapt to your pace and travel duration seamlessly.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Benefits -->
+        <section class="features-section" id="benefits" style="background: rgba(255,255,255,0.01);">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>Why Travelers Love Us</h2>
+                </div>
+                <div class="grid-3">
+                    <div class="feature-card glass glass-hover reveal">
+                        <div class="feature-icon">🚀</div>
+                        <h3>Instant Planning</h3>
+                        <p>Go from dreaming to booking in seconds with our lightning-fast AI engine.</p>
+                    </div>
+                    <div class="feature-card glass glass-hover reveal">
+                        <div class="feature-icon">🌍</div>
+                        <h3>Local Insights</h3>
+                        <p>Access hidden gems and local favorites that aren't in the guidebooks.</p>
+                    </div>
+                    <div class="feature-card glass glass-hover reveal">
+                        <div class="feature-icon">🛡️</div>
+                        <h3>Safety First</h3>
+                        <p>Real-time travel advisories and safety tips for every destination.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="cta-section" id="chat">
+            <div class="container">
+                <div class="cta-card reveal">
+                    <h2 style="font-size: 3rem; margin-bottom: 1.5rem;">Your Adventure Starts Here</h2>
+                    <p style="font-size: 1.2rem; color: var(--text-muted); margin-bottom: 2.5rem; max-width: 700px; margin-inline: auto;">Join thousands of smart travelers who plan their trips with TravelPlannerBot.</p>
+                    <button class="btn btn-primary" id="openChatBtn2" style="padding: 1.25rem 3rem; font-size: 1.1rem;">
+                        Start Your Free Plan
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer style="padding: 4rem 0; border-top: 1px solid var(--border-glass);">
+        <div class="container">
+            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 2rem;">
+                <div class="brand">
+                    <span class="brand-icon">✈️</span>
+                    <h2 class="font-heading" style="font-size: 1.2rem;">TravelPlannerBot</h2>
+                </div>
+                <p style="color: var(--text-dim); font-size: 0.9rem;">&copy; 2026 TravelPlannerBot AI. All rights reserved.</p>
+                <div style="display: flex; gap: 1.5rem;">
+                    <a href="#" style="color: var(--text-dim); text-decoration: none;">Privacy</a>
+                    <a href="#" style="color: var(--text-dim); text-decoration: none;">Terms</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Dialogflow Messenger -->
+    <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+    <df-messenger
+        intent="WELCOME"
+        chat-title="TravelPlannerBot"
+        agent-id="30266acf-27d9-493f-8375-ac9a83e4cae1"
+        language-code="en">
+    </df-messenger>
+
+    <script src="script.js"></script>
+</body>
+</html>
